@@ -2834,7 +2834,7 @@ input[type=search]::-webkit-search-results-decoration {
   z-index: 1;
 }
 #home.hero-area:before {
-  background-image: url(../img/diamond/01.png);
+  background-image: url(../img/diamond/oval-solitaire.jpg);
   position: absolute;
   content: "";
   top: 0;
